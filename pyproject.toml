@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Build wissenschaftlich gepflegte ADHS-Anki-Decks aus YAML-Dateien."
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
+license = { file = "LICENSE" }
 authors = [
   { name = "H234598" }
 ]
